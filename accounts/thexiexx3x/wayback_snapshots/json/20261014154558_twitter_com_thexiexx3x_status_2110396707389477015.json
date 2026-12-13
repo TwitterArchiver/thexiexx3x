@@ -1,0 +1,378 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2110174541662101504"
+      ],
+      "media_source_tweet_id": [
+        "2110174706183569749"
+      ]
+    },
+    "author_id": "2054583279257583616",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2110396707389477015",
+    "created_at": "2026-10-14T15:45:58.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T16:45:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110396707389477015"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1373350702060306434",
+          "start": 3,
+          "username": "cybermistic"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Gk99d0kApv",
+          "end": 44,
+          "expanded_url": "https://x.com/cybermistic/status/2110174706183569749/video/1",
+          "media_key": "13_2110174541662101504",
+          "start": 21,
+          "url": "https://t.co/Gk99d0kApv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110396707389477015",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2110174541662101504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 75
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110174706183569749",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @cybermistic: ⛺️🌀 https://t.co/Gk99d0kApv"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12000,
+        "height": 2048,
+        "media_key": "13_2110174541662101504",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110174541662101504/img/oGgQi_NMFk_FJwqt.jpg",
+        "public_metrics": {
+          "view_count": 2105
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110174541662101504/pl/TkrwOxD62rC10PWa.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110174541662101504/vid/avc1/2048x2048/wHEmtujqf64JC3kX.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110174541662101504/vid/avc1/540x540/soKgKTgaqznwHkNi.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110174541662101504/vid/avc1/720x720/gSUC5vhTeeB9pqzj.mp4"
+          },
+          {
+            "bit_rate": 8768000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110174541662101504/vid/avc1/1080x1080/sQVvla_gVWhUAu3A.mp4"
+          },
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110174541662101504/vid/avc1/320x320/g_yNWBMBKzCIrt1X.mp4"
+          }
+        ],
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110174541662101504"
+          ],
+          "media_source_tweet_id": [
+            "2110174706183569749"
+          ]
+        },
+        "author_id": "2054583279257583616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2110396707389477015",
+        "created_at": "2026-10-14T15:45:58.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T16:45:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110396707389477015"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1373350702060306434",
+              "start": 3,
+              "username": "cybermistic"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Gk99d0kApv",
+              "end": 44,
+              "expanded_url": "https://x.com/cybermistic/status/2110174706183569749/video/1",
+              "media_key": "13_2110174541662101504",
+              "start": 21,
+              "url": "https://t.co/Gk99d0kApv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110396707389477015",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2110174541662101504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 75
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110174706183569749",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @cybermistic: ⛺️🌀 https://t.co/Gk99d0kApv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110174541662101504"
+          ]
+        },
+        "author_id": "1373350702060306434",
+        "conversation_id": "2110174706183569749",
+        "created_at": "2026-10-14T01:03:49.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T02:03:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110174706183569749"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Gk99d0kApv",
+              "end": 27,
+              "expanded_url": "https://x.com/cybermistic/status/2110174706183569749/video/1",
+              "media_key": "13_2110174541662101504",
+              "start": 4,
+              "url": "https://t.co/Gk99d0kApv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110174706183569749",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2110174541662101504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 49,
+          "impression_count": 5985,
+          "like_count": 389,
+          "quote_count": 5,
+          "reply_count": 10,
+          "retweet_count": 75
+        },
+        "reply_settings": "everyone",
+        "text": "⛺️🌀 https://t.co/Gk99d0kApv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix_xie\n以前的号@thexiexx",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 12,
+                "username": "lkuaix_xie"
+              },
+              {
+                "end": 37,
+                "start": 28,
+                "username": "thexiexx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn6nm6"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2110396707389477015",
+        "name": "嚼嚼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 347,
+          "like_count": 3657,
+          "listed_count": 0,
+          "media_count": 348,
+          "tweet_count": 3059
+        },
+        "url": "https://t.co/QEp5sn6nm6",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-20T19:08:28.000Z",
+        "description": "artist - Welcome to Cyber Mystic Garden of my innner child\nSR, FND, OS, OBJKT, Exchange, 6529 card, etc\n\nhttps://t.co/7HK9S5qyE9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/pinel.marcelo",
+                "end": 128,
+                "expanded_url": "https://linktr.ee/pinel.marcelo",
+                "start": 105,
+                "url": "https://t.co/7HK9S5qyE9"
+              }
+            ]
+          }
+        },
+        "id": "1373350702060306434",
+        "is_identity_verified": false,
+        "location": "Brasil",
+        "most_recent_tweet_id": "2110174706183569749",
+        "name": "CyberMysticGarden - Marcelo Pinel",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1373350702060306434/1723135282",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1904898761836425216/XaZgf4GF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28691,
+          "following_count": 1681,
+          "like_count": 47668,
+          "listed_count": 244,
+          "media_count": 2943,
+          "tweet_count": 26373
+        },
+        "url": "",
+        "username": "cybermistic",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

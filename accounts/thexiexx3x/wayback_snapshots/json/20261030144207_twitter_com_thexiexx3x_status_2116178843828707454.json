@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2115986629940662272"
+      ],
+      "media_source_tweet_id": [
+        "2115986712077730221"
+      ]
+    },
+    "author_id": "2054583279257583616",
+    "conversation_id": "2116178843828707454",
+    "created_at": "2026-10-30T14:42:07.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T15:42:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116178843828707454"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1708926527927193601",
+          "start": 3,
+          "username": "areyourecording"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/s8gDspPdHs",
+          "end": 44,
+          "expanded_url": "https://x.com/areyourecording/status/2115986712077730221/video/1",
+          "media_key": "13_2115986629940662272",
+          "start": 21,
+          "url": "https://t.co/s8gDspPdHs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116178843828707454",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2115986629940662272"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115986712077730221",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @areyourecording: https://t.co/s8gDspPdHs"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 73364,
+        "height": 2160,
+        "media_key": "13_2115986629940662272",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115986629940662272/img/BDODsd1mDrXrRTm0.jpg",
+        "public_metrics": {
+          "view_count": 645
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115986629940662272/vid/avc1/450x270/rxD00roYsWfZyYEw.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115986629940662272/vid/avc1/600x360/4s4TFM7t54JAAFu8.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115986629940662272/vid/avc1/1200x720/O_EJghFdJNKWPxUN.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115986629940662272/pl/3ih2wx4bj0NM7FkJ.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 3600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115986629940662272"
+          ],
+          "media_source_tweet_id": [
+            "2115986712077730221"
+          ]
+        },
+        "author_id": "2054583279257583616",
+        "conversation_id": "2116178843828707454",
+        "created_at": "2026-10-30T14:42:07.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T15:42:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116178843828707454"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1708926527927193601",
+              "start": 3,
+              "username": "areyourecording"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/s8gDspPdHs",
+              "end": 44,
+              "expanded_url": "https://x.com/areyourecording/status/2115986712077730221/video/1",
+              "media_key": "13_2115986629940662272",
+              "start": 21,
+              "url": "https://t.co/s8gDspPdHs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116178843828707454",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2115986629940662272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115986712077730221",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @areyourecording: https://t.co/s8gDspPdHs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115986629940662272"
+          ]
+        },
+        "author_id": "1708926527927193601",
+        "conversation_id": "2115986712077730221",
+        "created_at": "2026-10-30T01:58:39.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T02:58:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115986712077730221"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/s8gDspPdHs",
+              "end": 23,
+              "expanded_url": "https://x.com/areyourecording/status/2115986712077730221/video/1",
+              "media_key": "13_2115986629940662272",
+              "start": 0,
+              "url": "https://t.co/s8gDspPdHs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115986712077730221",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2115986629940662272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 3225,
+          "like_count": 48,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/s8gDspPdHs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 12,
+                "username": "lkuaix"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn5Pwy"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2116178843828707454",
+        "name": "嚼嚼",
+        "pinned_tweet_id": "2111848739111657566",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 191,
+          "like_count": 3895,
+          "listed_count": 0,
+          "media_count": 363,
+          "tweet_count": 3168
+        },
+        "url": "https://t.co/QEp5sn5Pwy",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-02T19:26:58.000Z",
+        "description": "",
+        "id": "1708926527927193601",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2115986712077730221",
+        "name": "ً",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1708926527927193601/1793217664",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109284484201803776/ckkg8n-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2932,
+          "following_count": 11,
+          "like_count": 4089,
+          "listed_count": 6,
+          "media_count": 1630,
+          "tweet_count": 1657
+        },
+        "url": "",
+        "username": "areyourecording",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

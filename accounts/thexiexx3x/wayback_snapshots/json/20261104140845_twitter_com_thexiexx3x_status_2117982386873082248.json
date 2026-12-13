@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117709185571811328"
+      ],
+      "media_source_tweet_id": [
+        "2117709206694314104"
+      ]
+    },
+    "author_id": "2054583279257583616",
+    "conversation_id": "2117982386873082248",
+    "created_at": "2026-11-04T14:08:45.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T15:08:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117982386873082248"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1984079399000666113",
+          "start": 3,
+          "username": "fushidere"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EdtkGOtdGW",
+          "end": 38,
+          "expanded_url": "https://x.com/fushidere/status/2117709206694314104/video/1",
+          "media_key": "13_2117709185571811328",
+          "start": 15,
+          "url": "https://t.co/EdtkGOtdGW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117982386873082248",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2117709185571811328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1447
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117709206694314104",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fushidere: https://t.co/EdtkGOtdGW"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9264,
+        "height": 480,
+        "media_key": "13_2117709185571811328",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117709185571811328/img/D-lJafGThUXx7Itd.jpg",
+        "public_metrics": {
+          "view_count": 37952
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117709185571811328/vid/avc1/360x270/MNcQQm_5ElJIeAD6.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117709185571811328/vid/avc1/480x360/B5NyeKGYmT6HnhqZ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117709185571811328/vid/avc1/640x480/7lnGHaOLaQo6VXYZ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117709185571811328/pl/PZCOxzPl3_atj94t.m3u8"
+          }
+        ],
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117709185571811328"
+          ],
+          "media_source_tweet_id": [
+            "2117709206694314104"
+          ]
+        },
+        "author_id": "2054583279257583616",
+        "conversation_id": "2117982386873082248",
+        "created_at": "2026-11-04T14:08:45.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T15:08:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117982386873082248"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1984079399000666113",
+              "start": 3,
+              "username": "fushidere"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EdtkGOtdGW",
+              "end": 38,
+              "expanded_url": "https://x.com/fushidere/status/2117709206694314104/video/1",
+              "media_key": "13_2117709185571811328",
+              "start": 15,
+              "url": "https://t.co/EdtkGOtdGW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117982386873082248",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2117709185571811328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1447
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117709206694314104",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fushidere: https://t.co/EdtkGOtdGW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117709185571811328"
+          ]
+        },
+        "author_id": "1984079399000666113",
+        "conversation_id": "2117709206694314104",
+        "created_at": "2026-11-03T20:03:14.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T21:03:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117709206694314104"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EdtkGOtdGW",
+              "end": 23,
+              "expanded_url": "https://x.com/fushidere/status/2117709206694314104/video/1",
+              "media_key": "13_2117709185571811328",
+              "start": 0,
+              "url": "https://t.co/EdtkGOtdGW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117709206694314104",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2117709185571811328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1399,
+          "impression_count": 89941,
+          "like_count": 7954,
+          "quote_count": 19,
+          "reply_count": 18,
+          "retweet_count": 1447
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/EdtkGOtdGW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 12,
+                "username": "lkuaix"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn5Pwy"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2117982386873082248",
+        "name": "嚼嚼",
+        "pinned_tweet_id": "2111848739111657566",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136,
+          "following_count": 198,
+          "like_count": 3958,
+          "listed_count": 0,
+          "media_count": 348,
+          "tweet_count": 3179
+        },
+        "url": "https://t.co/QEp5sn5Pwy",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-31T02:06:11.000Z",
+        "description": "eu sou muito fa da fujiwara no mokou e de touhou 8",
+        "id": "1984079399000666113",
+        "is_identity_verified": false,
+        "location": "bamboo forest of the lost",
+        "most_recent_tweet_id": "2117753509080637455",
+        "name": "brie",
+        "pinned_tweet_id": "2117709206694314104",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984079399000666113/1781812412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117765112555544577/4VFeC9iM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315,
+          "following_count": 47,
+          "like_count": 1988,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 80
+        },
+        "url": "",
+        "username": "fushidere",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

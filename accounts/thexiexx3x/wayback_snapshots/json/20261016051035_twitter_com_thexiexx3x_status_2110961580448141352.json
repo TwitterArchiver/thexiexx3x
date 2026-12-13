@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2110844097216802816"
+      ],
+      "media_source_tweet_id": [
+        "2110844115776901584"
+      ]
+    },
+    "author_id": "2054583279257583616",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2110961580448141352",
+    "created_at": "2026-10-16T05:10:35.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T06:10:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110961580448141352"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1970633599721304065",
+          "start": 3,
+          "username": "butchcapt"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Ofg2z1YnFd",
+          "end": 65,
+          "expanded_url": "https://x.com/butchcapt/status/2110844115776901584/photo/1",
+          "media_key": "16_2110844097216802816",
+          "start": 42,
+          "url": "https://t.co/Ofg2z1YnFd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110961580448141352",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "16_2110844097216802816"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 93
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110844115776901584",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @butchcapt: i need sam in a snuff film https://t.co/Ofg2z1YnFd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 500,
+        "media_key": "16_2110844097216802816",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HUs5hc7WcAAayTr.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HUs5hc7WcAAayTr.mp4"
+          }
+        ],
+        "width": 600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2110844097216802816"
+          ],
+          "media_source_tweet_id": [
+            "2110844115776901584"
+          ]
+        },
+        "author_id": "2054583279257583616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2110961580448141352",
+        "created_at": "2026-10-16T05:10:35.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T06:10:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110961580448141352"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1970633599721304065",
+              "start": 3,
+              "username": "butchcapt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ofg2z1YnFd",
+              "end": 65,
+              "expanded_url": "https://x.com/butchcapt/status/2110844115776901584/photo/1",
+              "media_key": "16_2110844097216802816",
+              "start": 42,
+              "url": "https://t.co/Ofg2z1YnFd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110961580448141352",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2110844097216802816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 93
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110844115776901584",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @butchcapt: i need sam in a snuff film https://t.co/Ofg2z1YnFd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2110844097216802816"
+          ]
+        },
+        "author_id": "1970633599721304065",
+        "conversation_id": "2110844115776901584",
+        "created_at": "2026-10-15T21:23:49.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T22:23:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110844115776901584"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ofg2z1YnFd",
+              "end": 50,
+              "expanded_url": "https://x.com/butchcapt/status/2110844115776901584/photo/1",
+              "media_key": "16_2110844097216802816",
+              "start": 27,
+              "url": "https://t.co/Ofg2z1YnFd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110844115776901584",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2110844097216802816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 64,
+          "impression_count": 3613,
+          "like_count": 524,
+          "quote_count": 3,
+          "reply_count": 4,
+          "retweet_count": 93
+        },
+        "reply_settings": "everyone",
+        "text": "i need sam in a snuff film https://t.co/Ofg2z1YnFd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix_xie\n以前的号@thexiexx",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 12,
+                "username": "lkuaix_xie"
+              },
+              {
+                "end": 37,
+                "start": 28,
+                "username": "thexiexx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn6nm6"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2110961580448141352",
+        "name": "嚼嚼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 134,
+          "following_count": 350,
+          "like_count": 3697,
+          "listed_count": 0,
+          "media_count": 350,
+          "tweet_count": 3077
+        },
+        "url": "https://t.co/QEp5sn6nm6",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T23:37:27.000Z",
+        "description": "christ is cruel, but you’re so crueler\n#spntwt #etheltwt #shtwtt | 18",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 46,
+                "start": 39,
+                "tag": "spntwt"
+              },
+              {
+                "end": 56,
+                "start": 47,
+                "tag": "etheltwt"
+              },
+              {
+                "end": 64,
+                "start": 57,
+                "tag": "shtwtt"
+              }
+            ]
+          }
+        },
+        "id": "1970633599721304065",
+        "is_identity_verified": false,
+        "location": "evil ass rape building",
+        "most_recent_tweet_id": "2110930017173549419",
+        "name": "dean",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970633599721304065/1791776964",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110142406666416128/wWDuRq4b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 55,
+          "following_count": 47,
+          "like_count": 4916,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 2012
+        },
+        "url": "",
+        "username": "butchcapt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

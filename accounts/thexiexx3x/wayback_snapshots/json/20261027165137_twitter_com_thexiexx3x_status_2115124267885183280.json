@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054583279257583616",
+    "conversation_id": "2115124267885183280",
+    "created_at": "2026-10-27T16:51:37.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T17:51:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115124267885183280"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2040557415796494336",
+          "start": 3,
+          "username": "egen_gren"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115124267885183280",
+    "lang": "ru",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 742
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114496385139847495",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @egen_gren: Я сука ненавижу это видео, потому что как только начинаешь задумываться, понимаешь, что птица идёт так-то по миру, где нет Н…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054583279257583616",
+        "conversation_id": "2115124267885183280",
+        "created_at": "2026-10-27T16:51:37.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T17:51:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115124267885183280"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2040557415796494336",
+              "start": 3,
+              "username": "egen_gren"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115124267885183280",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 742
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114496385139847495",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @egen_gren: Я сука ненавижу это видео, потому что как только начинаешь задумываться, понимаешь, что птица идёт так-то по миру, где нет Н…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040557415796494336",
+        "conversation_id": "2114496385139847495",
+        "created_at": "2026-10-25T23:16:38.000Z",
+        "display_text_range": [
+          0,
+          264
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T00:16:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114496385139847495"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Mcuquerella/st…",
+              "end": 288,
+              "expanded_url": "https://twitter.com/Mcuquerella/status/2114285715894759498",
+              "start": 265,
+              "url": "https://t.co/Mej0VdJdq7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114496385139847495",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 839,
+          "impression_count": 393479,
+          "like_count": 10310,
+          "quote_count": 71,
+          "reply_count": 80,
+          "retweet_count": 742
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114285715894759498",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Я сука ненавижу это видео, потому что как только начинаешь задумываться, понимаешь, что птица идёт так-то по миру, где нет НИХУЯ, и у неё есть выбор только между тем, чтобы хоть когда-то почувствовать радость, либо бесконечно идти по пустоте, очень экзистенциально https://t.co/Mej0VdJdq7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 12,
+                "username": "lkuaix"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn5Pwy"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2115124267885183280",
+        "name": "嚼嚼",
+        "pinned_tweet_id": "2111848739111657566",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 133,
+          "following_count": 193,
+          "like_count": 3852,
+          "listed_count": 0,
+          "media_count": 362,
+          "tweet_count": 3155
+        },
+        "url": "https://t.co/QEp5sn5Pwy",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T22:29:49.000Z",
+        "description": "🇷🇺 18 лет он/она\nХуежник, пейсатель, тунеядец\nДни долбоебы",
+        "id": "2040557415796494336",
+        "is_identity_verified": false,
+        "location": "Москва, Россия",
+        "most_recent_tweet_id": "2115111025049563485",
+        "name": "Женя Гриневъ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040557415796494336/1777748440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065902641264156672/5kTzNGtB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 7,
+          "like_count": 785,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 155
+        },
+        "url": "",
+        "username": "egen_gren",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

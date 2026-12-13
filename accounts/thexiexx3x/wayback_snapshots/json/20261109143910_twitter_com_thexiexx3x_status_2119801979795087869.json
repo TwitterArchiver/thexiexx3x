@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054583279257583616",
+    "conversation_id": "2119801979795087869",
+    "created_at": "2026-11-09T14:39:10.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T15:39:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119801979795087869"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1430117480865746952",
+          "start": 3,
+          "username": "HuytrewqKPS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119801979795087869",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 36
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119506238107177089",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HuytrewqKPS: 250fo福利抽奖 需要关注转发评论点赞\n第一名 10USDT + 10g PR/110mg Iso\n第二名 5USDT/10g PR/110mg iso（2名）\n第三名 8g PR/100mg iso（2名）\n2026/11/15 开奖\n以上…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054583279257583616",
+        "conversation_id": "2119801979795087869",
+        "created_at": "2026-11-09T14:39:10.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T15:39:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119801979795087869"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1430117480865746952",
+              "start": 3,
+              "username": "HuytrewqKPS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119801979795087869",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 36
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119506238107177089",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HuytrewqKPS: 250fo福利抽奖 需要关注转发评论点赞\n第一名 10USDT + 10g PR/110mg Iso\n第二名 5USDT/10g PR/110mg iso（2名）\n第三名 8g PR/100mg iso（2名）\n2026/11/15 开奖\n以上…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1430117480865746952",
+        "conversation_id": "2119506238107177089",
+        "created_at": "2026-11-08T19:04:00.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T20:04:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119506238107177089"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119506238107177089",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 948,
+          "like_count": 47,
+          "quote_count": 0,
+          "reply_count": 40,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "250fo福利抽奖 需要关注转发评论点赞\n第一名 10USDT + 10g PR/110mg Iso\n第二名 5USDT/10g PR/110mg iso（2名）\n第三名 8g PR/100mg iso（2名）\n2026/11/15 开奖\n以上邮费均10￥ 需自付"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn6nm6"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2119801979795087869",
+        "name": "嚼嚼",
+        "pinned_tweet_id": "2111848739111657566",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136,
+          "following_count": 199,
+          "like_count": 4034,
+          "listed_count": 0,
+          "media_count": 349,
+          "tweet_count": 3193
+        },
+        "url": "https://t.co/QEp5sn6nm6",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-24T10:39:20.000Z",
+        "description": "普通的od蛆od着普通的普瑞巴林\n请直接使用telegram联系，x私信回复可能较慢",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KW_SB_ANGEL",
+                "end": 23,
+                "expanded_url": "https://t.me/KW_SB_ANGEL",
+                "start": 0,
+                "url": "https://t.co/7atVnLIwwr"
+              }
+            ]
+          }
+        },
+        "id": "1430117480865746952",
+        "is_identity_verified": false,
+        "location": "普瑞巴林星球",
+        "most_recent_tweet_id": "2119506238107177089",
+        "name": "huytrewq_kps",
+        "pinned_tweet_id": "2109935974994399692",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1430117480865746952/1784637022",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1430118149144256514/mhYnEPWN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 268,
+          "following_count": 190,
+          "like_count": 38,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 101
+        },
+        "url": "https://t.co/7atVnLIwwr",
+        "username": "HuytrewqKPS",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

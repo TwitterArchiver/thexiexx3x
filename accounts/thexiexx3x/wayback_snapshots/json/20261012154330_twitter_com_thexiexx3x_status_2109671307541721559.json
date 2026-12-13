@@ -1,0 +1,391 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2109425200274067456"
+      ],
+      "media_source_tweet_id": [
+        "2109425305303613601"
+      ]
+    },
+    "author_id": "2054583279257583616",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2109671307541721559",
+    "created_at": "2026-10-12T15:43:30.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T16:43:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109671307541721559"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1479118183797645317",
+          "start": 3,
+          "username": "goo_vision"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/v9JyNLnVS4",
+          "end": 50,
+          "expanded_url": "https://x.com/goo_vision/status/2109425305303613601/video/1",
+          "media_key": "13_2109425200274067456",
+          "start": 27,
+          "url": "https://t.co/v9JyNLnVS4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109671307541721559",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2109425200274067456"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 122
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109425305303613601",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @goo_vision: Inside out https://t.co/v9JyNLnVS4"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6041,
+        "height": 1440,
+        "media_key": "13_2109425200274067456",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109425200274067456/img/m0UOx-hAq0m44GDr.jpg",
+        "public_metrics": {
+          "view_count": 2862
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109425200274067456/vid/avc1/540x540/C0vdd7K_W7ar_s3J.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109425200274067456/vid/avc1/720x720/V6YDFN_OKO1dyiCV.mp4"
+          },
+          {
+            "bit_rate": 8768000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109425200274067456/vid/avc1/1440x1440/zXZZumIKsqt9lav_.mp4"
+          },
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109425200274067456/vid/avc1/320x320/cm2vEr7aV-K5lDWr.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109425200274067456/pl/7wPlqAfjNcZUZ2Ft.m3u8"
+          }
+        ],
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109425200274067456"
+          ],
+          "media_source_tweet_id": [
+            "2109425305303613601"
+          ]
+        },
+        "author_id": "2054583279257583616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109671307541721559",
+        "created_at": "2026-10-12T15:43:30.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T16:43:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109671307541721559"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1479118183797645317",
+              "start": 3,
+              "username": "goo_vision"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/v9JyNLnVS4",
+              "end": 50,
+              "expanded_url": "https://x.com/goo_vision/status/2109425305303613601/video/1",
+              "media_key": "13_2109425200274067456",
+              "start": 27,
+              "url": "https://t.co/v9JyNLnVS4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109671307541721559",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2109425200274067456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 122
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109425305303613601",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @goo_vision: Inside out https://t.co/v9JyNLnVS4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109425200274067456"
+          ]
+        },
+        "author_id": "1479118183797645317",
+        "conversation_id": "2109425305303613601",
+        "created_at": "2026-10-11T23:25:58.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T00:25:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109425305303613601"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/v9JyNLnVS4",
+              "end": 34,
+              "expanded_url": "https://x.com/goo_vision/status/2109425305303613601/video/1",
+              "media_key": "13_2109425200274067456",
+              "start": 11,
+              "url": "https://t.co/v9JyNLnVS4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109425305303613601",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2109425200274067456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 100,
+          "impression_count": 8919,
+          "like_count": 772,
+          "quote_count": 2,
+          "reply_count": 8,
+          "retweet_count": 122
+        },
+        "reply_settings": "everyone",
+        "text": "Inside out https://t.co/v9JyNLnVS4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix_xie\n以前的号@thexiexx",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 12,
+                "username": "lkuaix_xie"
+              },
+              {
+                "end": 37,
+                "start": 28,
+                "username": "thexiexx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn6nm6"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2109671307541721559",
+        "name": "嚼嚼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 135,
+          "following_count": 347,
+          "like_count": 3599,
+          "listed_count": 0,
+          "media_count": 346,
+          "tweet_count": 3051
+        },
+        "url": "https://t.co/QEp5sn6nm6",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-06T15:51:07.000Z",
+        "description": "Artist and Designer  🇩🇪  |  Visions from the latent space\nManifold  |  https://t.co/Th2o1ZeBby\nOBJKT  |  https://t.co/pD7UdMIIdS",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "manifold.xyz/@goovision",
+                "end": 94,
+                "expanded_url": "https://manifold.xyz/@goovision",
+                "start": 71,
+                "url": "https://t.co/Th2o1ZeBby"
+              },
+              {
+                "display_url": "objkt.com/@goovision",
+                "end": 128,
+                "expanded_url": "https://objkt.com/@goovision",
+                "start": 105,
+                "url": "https://t.co/pD7UdMIIdS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/goovision",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/goovision",
+                "start": 0,
+                "url": "https://t.co/rXFA2ejpcU"
+              }
+            ]
+          }
+        },
+        "id": "1479118183797645317",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109664502136336384",
+        "name": "goo.vision",
+        "pinned_tweet_id": "2089483550437278123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1479118183797645317/1789571296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023487210302173190/fVNP9plu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 49080,
+          "following_count": 602,
+          "like_count": 32277,
+          "listed_count": 381,
+          "media_count": 3187,
+          "tweet_count": 12091
+        },
+        "url": "https://t.co/rXFA2ejpcU",
+        "username": "goo_vision",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

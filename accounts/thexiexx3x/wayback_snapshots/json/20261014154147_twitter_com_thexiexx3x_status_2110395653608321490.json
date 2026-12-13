@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2110075130554822657"
+      ],
+      "media_source_tweet_id": [
+        "2110075153711563030"
+      ]
+    },
+    "author_id": "2054583279257583616",
+    "conversation_id": "2110395653608321490",
+    "created_at": "2026-10-14T15:41:47.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T16:41:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110395653608321490"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 22,
+          "start": 16,
+          "tag": "骸音シーエ"
+        },
+        {
+          "end": 28,
+          "start": 23,
+          "tag": "miku"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1553801063089651712",
+          "start": 3,
+          "username": "A_T_Medusa"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XbCE2PIN7D",
+          "end": 52,
+          "expanded_url": "https://x.com/A_T_Medusa/status/2110075153711563030/video/1",
+          "media_key": "13_2110075130554822657",
+          "start": 29,
+          "url": "https://t.co/XbCE2PIN7D"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110395653608321490",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2110075130554822657"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 343
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110075153711563030",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @A_T_Medusa: #骸音シーエ #miku https://t.co/XbCE2PIN7D"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 18083,
+        "height": 640,
+        "media_key": "13_2110075130554822657",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110075130554822657/img/zZx6WGkegGoPs8ia.jpg",
+        "public_metrics": {
+          "view_count": 10756
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110075130554822657/vid/avc1/320x426/T34sSVa2zTeShxgm.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110075130554822657/vid/avc1/480x640/Y_2e-0dF6RHqVirJ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110075130554822657/pl/pjzmTO6sOd0nsrTz.m3u8?v=959"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110075130554822657"
+          ],
+          "media_source_tweet_id": [
+            "2110075153711563030"
+          ]
+        },
+        "author_id": "2054583279257583616",
+        "conversation_id": "2110395653608321490",
+        "created_at": "2026-10-14T15:41:47.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T16:41:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110395653608321490"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 16,
+              "tag": "骸音シーエ"
+            },
+            {
+              "end": 28,
+              "start": 23,
+              "tag": "miku"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1553801063089651712",
+              "start": 3,
+              "username": "A_T_Medusa"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XbCE2PIN7D",
+              "end": 52,
+              "expanded_url": "https://x.com/A_T_Medusa/status/2110075153711563030/video/1",
+              "media_key": "13_2110075130554822657",
+              "start": 29,
+              "url": "https://t.co/XbCE2PIN7D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110395653608321490",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2110075130554822657"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 343
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110075153711563030",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @A_T_Medusa: #骸音シーエ #miku https://t.co/XbCE2PIN7D"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110075130554822657"
+          ]
+        },
+        "author_id": "1553801063089651712",
+        "conversation_id": "2110075153711563030",
+        "created_at": "2026-10-13T18:28:14.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T19:28:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110075153711563030"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 0,
+              "tag": "骸音シーエ"
+            },
+            {
+              "end": 12,
+              "start": 7,
+              "tag": "miku"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XbCE2PIN7D",
+              "end": 36,
+              "expanded_url": "https://x.com/A_T_Medusa/status/2110075153711563030/video/1",
+              "media_key": "13_2110075130554822657",
+              "start": 13,
+              "url": "https://t.co/XbCE2PIN7D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110075153711563030",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2110075130554822657"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 301,
+          "impression_count": 21568,
+          "like_count": 2908,
+          "quote_count": 13,
+          "reply_count": 7,
+          "retweet_count": 343
+        },
+        "reply_settings": "everyone",
+        "text": "#骸音シーエ #miku https://t.co/XbCE2PIN7D"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix_xie\n以前的号@thexiexx",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 12,
+                "username": "lkuaix_xie"
+              },
+              {
+                "end": 37,
+                "start": 28,
+                "username": "thexiexx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn6nm6"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2110395653608321490",
+        "name": "嚼嚼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 347,
+          "like_count": 3656,
+          "listed_count": 0,
+          "media_count": 348,
+          "tweet_count": 3058
+        },
+        "url": "https://t.co/QEp5sn6nm6",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-31T17:53:50.000Z",
+        "description": "Goes by Kutu | Kigurumi hobbyist | Happy to chat & share thoughts. \nDiscord ID: kutu51_29293  _(:з」∠)_",
+        "id": "1553801063089651712",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110184101328351284",
+        "name": "苦荼51",
+        "pinned_tweet_id": "2022631559778721811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1553801063089651712/1789579379",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100274149759606784/tZu_ez0X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1851,
+          "following_count": 747,
+          "like_count": 16866,
+          "listed_count": 10,
+          "media_count": 86,
+          "tweet_count": 871
+        },
+        "url": "",
+        "username": "A_T_Medusa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

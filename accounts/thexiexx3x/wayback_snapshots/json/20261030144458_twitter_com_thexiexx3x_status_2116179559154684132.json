@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054583279257583616",
+    "conversation_id": "2116179559154684132",
+    "created_at": "2026-10-30T14:44:58.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T15:44:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116179559154684132"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1099958845839818753",
+          "start": 3,
+          "username": "ok_4200"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116179559154684132",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115971731685036409",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ok_4200: 人类完蛋了......"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054583279257583616",
+        "conversation_id": "2116179559154684132",
+        "created_at": "2026-10-30T14:44:58.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T15:44:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116179559154684132"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1099958845839818753",
+              "start": 3,
+              "username": "ok_4200"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116179559154684132",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115971731685036409",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ok_4200: 人类完蛋了......"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1099958845839818753",
+        "conversation_id": "2115971731685036409",
+        "created_at": "2026-10-30T00:59:08.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T01:59:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115971731685036409"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115971731685036409",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 321,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "人类完蛋了......"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 12,
+                "username": "lkuaix"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn5Pwy"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2116179559154684132",
+        "name": "嚼嚼",
+        "pinned_tweet_id": "2111848739111657566",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 191,
+          "like_count": 3897,
+          "listed_count": 0,
+          "media_count": 363,
+          "tweet_count": 3170
+        },
+        "url": "https://t.co/QEp5sn5Pwy",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-02-25T09:06:39.000Z",
+        "description": "我回来啦！之前账号@fine_420 可以通过私密留言问题 看到会回复",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 9,
+                "username": "fine_420"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/YFL_420",
+                "end": 23,
+                "expanded_url": "https://t.me/YFL_420",
+                "start": 0,
+                "url": "https://t.co/4HtO2bcNNN"
+              }
+            ]
+          }
+        },
+        "id": "1099958845839818753",
+        "is_identity_verified": true,
+        "location": "420共和国",
+        "most_recent_tweet_id": "2116119611779453322",
+        "name": "伊芙琳 420 🍃🎫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1099958845839818753/1790665929",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104831533978943488/1GuKH6GF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 422,
+          "following_count": 24,
+          "like_count": 214,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 274
+        },
+        "url": "https://t.co/4HtO2bcNNN",
+        "username": "ok_4200",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

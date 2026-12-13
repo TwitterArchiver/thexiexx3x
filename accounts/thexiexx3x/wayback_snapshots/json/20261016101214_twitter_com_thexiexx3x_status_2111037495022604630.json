@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054583279257583616",
+    "conversation_id": "2110979591246684399",
+    "created_at": "2026-10-16T10:12:14.000Z",
+    "display_text_range": [
+      36,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T11:12:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111037495022604630"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2110336016930492416",
+          "start": 0,
+          "username": "qinraorc"
+        },
+        {
+          "end": 19,
+          "id": "2047425753227333632",
+          "start": 10,
+          "username": "YuganQwQ"
+        },
+        {
+          "end": 35,
+          "id": "1629877998148042757",
+          "start": 20,
+          "username": "99905230523aol"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111037495022604630",
+    "in_reply_to_user_id": "2110336016930492416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110979591246684399",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qinraorc @YuganQwQ @99905230523aol 卧槽我在他那边中奖了但是一直没发货 会被晶找吗"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [99905230523aol].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "99905230523aol",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "99905230523aol"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054583279257583616",
+        "conversation_id": "2110979591246684399",
+        "created_at": "2026-10-16T10:12:14.000Z",
+        "display_text_range": [
+          36,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T11:12:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111037495022604630"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2110336016930492416",
+              "start": 0,
+              "username": "qinraorc"
+            },
+            {
+              "end": 19,
+              "id": "2047425753227333632",
+              "start": 10,
+              "username": "YuganQwQ"
+            },
+            {
+              "end": 35,
+              "id": "1629877998148042757",
+              "start": 20,
+              "username": "99905230523aol"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111037495022604630",
+        "in_reply_to_user_id": "2110336016930492416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110979591246684399",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qinraorc @YuganQwQ @99905230523aol 卧槽我在他那边中奖了但是一直没发货 会被晶找吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110336016930492416",
+        "conversation_id": "2110979591246684399",
+        "created_at": "2026-10-16T06:22:09.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T07:22:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110979591246684399"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 22,
+              "id": "1629877998148042757",
+              "start": 7,
+              "username": "99905230523aol"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110979591246684399",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 818,
+          "like_count": 18,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "无政府主义联盟@99905230523aol也就是安那其目前已被晶哥逮捕。账号目前已被冻结。让我们纪念他祝他好运"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix_xie\n以前的号@thexiexx",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 12,
+                "username": "lkuaix_xie"
+              },
+              {
+                "end": 37,
+                "start": 28,
+                "username": "thexiexx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn6nm6"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2111037495022604630",
+        "name": "嚼嚼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 134,
+          "following_count": 351,
+          "like_count": 3705,
+          "listed_count": 0,
+          "media_count": 353,
+          "tweet_count": 3084
+        },
+        "url": "https://t.co/QEp5sn6nm6",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-14T11:46:56.000Z",
+        "description": "友好所有人 😋\n希望大家也对我友好🤤\n09年/17岁/oder/路亚佬/公路佬/弹弓佬🥵\n江苏邳州欢迎来骚扰捏",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qinraorc",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qinraorc",
+                "start": 0,
+                "url": "https://t.co/s8TA0B9kIE"
+              }
+            ]
+          }
+        },
+        "id": "2110336016930492416",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111003730325946628",
+        "name": "侵扰",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110336016930492416/1791978853",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110337267160297472/NZ1n95kI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46,
+          "following_count": 26,
+          "like_count": 13,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 16
+        },
+        "url": "https://t.co/s8TA0B9kIE",
+        "username": "qinraorc",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T21:23:13.000Z",
+        "description": "鱼干 | od | 餐券 | 🔪🩸 | 只跟同类互fo 查成分回fo 直fo是因为喜欢你呀 |\n前世@yuganbb823 恋人@ci_shang85157\n锁推的人我关注不了，因为我不知道你是啥成分哈",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 50,
+                "username": "yuganbb823"
+              },
+              {
+                "end": 78,
+                "start": 64,
+                "username": "ci_shang85157"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuganqwq",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuganqwq",
+                "start": 0,
+                "url": "https://t.co/19gBB14uzC"
+              }
+            ]
+          }
+        },
+        "id": "2047425753227333632",
+        "is_identity_verified": false,
+        "location": "距离你4.5km",
+        "most_recent_tweet_id": "2111027200921391574",
+        "name": "为何人生如此悲惨2.0",
+        "pinned_tweet_id": "2105458187768131727",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047425753227333632/1786741767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109788942400892928/zH3CWPi0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 730,
+          "following_count": 615,
+          "like_count": 7706,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 1974
+        },
+        "url": "https://t.co/19gBB14uzC",
+        "username": "YuganQwQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

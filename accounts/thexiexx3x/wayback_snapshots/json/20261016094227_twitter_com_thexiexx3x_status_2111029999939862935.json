@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111010975407325184"
+      ],
+      "media_source_tweet_id": [
+        "2111010982567027043"
+      ]
+    },
+    "author_id": "2054583279257583616",
+    "conversation_id": "2111029999939862935",
+    "created_at": "2026-10-16T09:42:27.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T10:42:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111029999939862935"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 21,
+          "start": 16,
+          "tag": "ヤニねこ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1954511704378994688",
+          "start": 3,
+          "username": "lkuaix_xie"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LAjFovlVPV",
+          "end": 50,
+          "expanded_url": "https://x.com/lkuaix_xie/status/2111010982567027043/photo/1",
+          "media_key": "3_2111010975407325184",
+          "start": 27,
+          "url": "https://t.co/LAjFovlVPV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111029999939862935",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2111010975407325184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111010982567027043",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lkuaix_xie: #ヤニねこ \n💊💊🐱 https://t.co/LAjFovlVPV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 768,
+        "media_key": "3_2111010975407325184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUvRTCoawAAh5o5.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111010975407325184"
+          ],
+          "media_source_tweet_id": [
+            "2111010982567027043"
+          ]
+        },
+        "author_id": "2054583279257583616",
+        "conversation_id": "2111029999939862935",
+        "created_at": "2026-10-16T09:42:27.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T10:42:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111029999939862935"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 16,
+              "tag": "ヤニねこ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1954511704378994688",
+              "start": 3,
+              "username": "lkuaix_xie"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LAjFovlVPV",
+              "end": 50,
+              "expanded_url": "https://x.com/lkuaix_xie/status/2111010982567027043/photo/1",
+              "media_key": "3_2111010975407325184",
+              "start": 27,
+              "url": "https://t.co/LAjFovlVPV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111029999939862935",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2111010975407325184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111010982567027043",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lkuaix_xie: #ヤニねこ \n💊💊🐱 https://t.co/LAjFovlVPV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111010975407325184"
+          ]
+        },
+        "author_id": "1954511704378994688",
+        "conversation_id": "2111010982567027043",
+        "created_at": "2026-10-16T08:26:53.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T09:26:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111010982567027043"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "ヤニねこ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LAjFovlVPV",
+              "end": 34,
+              "expanded_url": "https://x.com/lkuaix_xie/status/2111010982567027043/photo/1",
+              "media_key": "3_2111010975407325184",
+              "start": 11,
+              "url": "https://t.co/LAjFovlVPV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111010982567027043",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2111010975407325184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 103,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "#ヤニねこ \n💊💊🐱 https://t.co/LAjFovlVPV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix_xie\n以前的号@thexiexx",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 12,
+                "username": "lkuaix_xie"
+              },
+              {
+                "end": 37,
+                "start": 28,
+                "username": "thexiexx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn6nm6"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2111029999939862935",
+        "name": "嚼嚼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 134,
+          "following_count": 351,
+          "like_count": 3704,
+          "listed_count": 0,
+          "media_count": 353,
+          "tweet_count": 3083
+        },
+        "url": "https://t.co/QEp5sn6nm6",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-10T11:54:52.000Z",
+        "description": "🦂🦂",
+        "id": "1954511704378994688",
+        "is_identity_verified": false,
+        "location": "前置記憶",
+        "most_recent_tweet_id": "2111012207605772383",
+        "name": "虫曷",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954511704378994688/1756212927",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090844294055866368/vvFXLNFD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12,
+          "following_count": 145,
+          "like_count": 603,
+          "listed_count": 0,
+          "media_count": 111,
+          "tweet_count": 317
+        },
+        "url": "",
+        "username": "lkuaix_xie",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110037823017582592"
+      ]
+    },
+    "author_id": "2054583279257583616",
+    "conversation_id": "2110006837106155573",
+    "created_at": "2026-10-13T15:59:55.000Z",
+    "display_text_range": [
+      14,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T16:59:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110037828675772562"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2023256339363856384",
+          "start": 0,
+          "username": "Yumeoibito76"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mOHtBYhhMB",
+          "end": 52,
+          "expanded_url": "https://x.com/thexiexx3x/status/2110037828675772562/photo/1",
+          "media_key": "3_2110037823017582592",
+          "start": 29,
+          "url": "https://t.co/mOHtBYhhMB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110037828675772562",
+    "in_reply_to_user_id": "2023256339363856384",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110037823017582592"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110006837106155573",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yumeoibito76 我操这个晶好敬业也来问我了。 https://t.co/mOHtBYhhMB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2110037823017582592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUhcOHeaAAA1oko.jpg",
+        "width": 945
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2110006811072024576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUhAA--aUAA_Sav.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110037823017582592"
+          ]
+        },
+        "author_id": "2054583279257583616",
+        "conversation_id": "2110006837106155573",
+        "created_at": "2026-10-13T15:59:55.000Z",
+        "display_text_range": [
+          14,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T16:59:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110037828675772562"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2023256339363856384",
+              "start": 0,
+              "username": "Yumeoibito76"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mOHtBYhhMB",
+              "end": 52,
+              "expanded_url": "https://x.com/thexiexx3x/status/2110037828675772562/photo/1",
+              "media_key": "3_2110037823017582592",
+              "start": 29,
+              "url": "https://t.co/mOHtBYhhMB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110037828675772562",
+        "in_reply_to_user_id": "2023256339363856384",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110037823017582592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110006837106155573",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumeoibito76 我操这个晶好敬业也来问我了。 https://t.co/mOHtBYhhMB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110006811072024576"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2110006837106155573",
+        "created_at": "2026-10-13T13:56:46.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T14:56:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110006837106155573"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wFIdMskykx",
+              "end": 37,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2110006837106155573/photo/1",
+              "media_key": "3_2110006811072024576",
+              "start": 14,
+              "url": "https://t.co/wFIdMskykx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110006837106155573",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110006811072024576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1719,
+          "like_count": 31,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我一度怀疑对面晶哥也嗑大了 https://t.co/wFIdMskykx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix_xie\n以前的号@thexiexx",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 12,
+                "username": "lkuaix_xie"
+              },
+              {
+                "end": 37,
+                "start": 28,
+                "username": "thexiexx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn6nm6"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2110037828675772562",
+        "name": "嚼嚼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 139,
+          "following_count": 349,
+          "like_count": 3637,
+          "listed_count": 0,
+          "media_count": 348,
+          "tweet_count": 3057
+        },
+        "url": "https://t.co/QEp5sn6nm6",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2110006837106155573",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 726,
+          "following_count": 660,
+          "like_count": 31104,
+          "listed_count": 0,
+          "media_count": 272,
+          "tweet_count": 1846
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

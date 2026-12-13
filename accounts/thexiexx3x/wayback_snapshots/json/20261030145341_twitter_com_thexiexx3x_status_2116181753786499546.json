@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116181720546631680"
+      ]
+    },
+    "author_id": "2054583279257583616",
+    "conversation_id": "2116181753786499546",
+    "created_at": "2026-10-30T14:53:41.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T15:53:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116181753786499546"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/o3IQWReMG5",
+          "end": 77,
+          "expanded_url": "https://x.com/thexiexx3x/status/2116181753786499546/photo/1",
+          "media_key": "3_2116181720546631680",
+          "start": 54,
+          "url": "https://t.co/o3IQWReMG5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116181753786499546",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116181720546631680"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "关于专注达连用普瑞的事情 午休的时候感到明显心跳加快 然后呢这个专注达是过期两个月的。所以呢没什么参考价值 https://t.co/o3IQWReMG5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1715,
+        "media_key": "3_2116181720546631680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV4wEBVbYAAwW4L.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116181720546631680"
+          ]
+        },
+        "author_id": "2054583279257583616",
+        "conversation_id": "2116181753786499546",
+        "created_at": "2026-10-30T14:53:41.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T15:53:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116181753786499546"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/o3IQWReMG5",
+              "end": 77,
+              "expanded_url": "https://x.com/thexiexx3x/status/2116181753786499546/photo/1",
+              "media_key": "3_2116181720546631680",
+              "start": 54,
+              "url": "https://t.co/o3IQWReMG5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116181753786499546",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116181720546631680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "关于专注达连用普瑞的事情 午休的时候感到明显心跳加快 然后呢这个专注达是过期两个月的。所以呢没什么参考价值 https://t.co/o3IQWReMG5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 12,
+                "username": "lkuaix"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn5Pwy"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2116181753786499546",
+        "name": "嚼嚼",
+        "pinned_tweet_id": "2111848739111657566",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 191,
+          "like_count": 3897,
+          "listed_count": 0,
+          "media_count": 364,
+          "tweet_count": 3171
+        },
+        "url": "https://t.co/QEp5sn5Pwy",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

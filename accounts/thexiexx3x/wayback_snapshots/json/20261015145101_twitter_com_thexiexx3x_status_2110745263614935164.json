@@ -1,0 +1,791 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110277418514632704",
+        "3_2110277422155173888",
+        "3_2110277430896128000",
+        "3_2110277439104356352"
+      ],
+      "media_source_tweet_id": [
+        "2110407786110845046",
+        "2110407786110845046",
+        "2110407786110845046",
+        "2110407786110845046"
+      ]
+    },
+    "author_id": "2054583279257583616",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1179475592837615616",
+          "name": "Martin Scorsese"
+        }
+      },
+      {
+        "domain": {
+          "description": "An entertainment personality in the world, like Anderson Cooper or Miranda Sings",
+          "id": "58",
+          "name": "Entertainment Personality"
+        },
+        "entity": {
+          "id": "1179475592837615616",
+          "name": "Martin Scorsese"
+        }
+      },
+      {
+        "domain": {
+          "description": "A film like Rogue One: A Star Wars Story",
+          "id": "86",
+          "name": "Movie"
+        },
+        "entity": {
+          "id": "1290268694782701574",
+          "name": "Taxi Driver"
+        }
+      },
+      {
+        "domain": {
+          "description": "A movie genre like Action",
+          "id": "87",
+          "name": "Movie Genre"
+        },
+        "entity": {
+          "id": "1284215709757628416",
+          "name": "Cult classics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A movie genre like Action",
+          "id": "87",
+          "name": "Movie Genre"
+        },
+        "entity": {
+          "id": "1287840544744329216",
+          "name": "Crime Films"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1166410125994708993",
+          "name": "Directors, producers & writers"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1179475592837615616",
+          "name": "Martin Scorsese"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1284215709757628416",
+          "name": "Cult classics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1287840544744329216",
+          "name": "Crime Films"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1290268694782701574",
+          "name": "Taxi Driver"
+        }
+      }
+    ],
+    "conversation_id": "2110745263614935164",
+    "created_at": "2026-10-15T14:51:01.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T15:51:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110745263614935164"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "98696877",
+          "start": 3,
+          "username": "Gibboanxious"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LaOZ2oJaD8",
+          "end": 83,
+          "expanded_url": "https://x.com/Gibboanxious/status/2110407786110845046/photo/1",
+          "media_key": "3_2110277418514632704",
+          "start": 60,
+          "url": "https://t.co/LaOZ2oJaD8"
+        },
+        {
+          "display_url": "pic.x.com/LaOZ2oJaD8",
+          "end": 83,
+          "expanded_url": "https://x.com/Gibboanxious/status/2110407786110845046/photo/1",
+          "media_key": "3_2110277422155173888",
+          "start": 60,
+          "url": "https://t.co/LaOZ2oJaD8"
+        },
+        {
+          "display_url": "pic.x.com/LaOZ2oJaD8",
+          "end": 83,
+          "expanded_url": "https://x.com/Gibboanxious/status/2110407786110845046/photo/1",
+          "media_key": "3_2110277430896128000",
+          "start": 60,
+          "url": "https://t.co/LaOZ2oJaD8"
+        },
+        {
+          "display_url": "pic.x.com/LaOZ2oJaD8",
+          "end": 83,
+          "expanded_url": "https://x.com/Gibboanxious/status/2110407786110845046/photo/1",
+          "media_key": "3_2110277439104356352",
+          "start": 60,
+          "url": "https://t.co/LaOZ2oJaD8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110745263614935164",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2110277418514632704"
+      },
+      {
+        "media_key": "3_2110277422155173888"
+      },
+      {
+        "media_key": "3_2110277430896128000"
+      },
+      {
+        "media_key": "3_2110277439104356352"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110407786110845046",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Gibboanxious: Taxi Driver (1976) \n\ndir. Martin Scorsese https://t.co/LaOZ2oJaD8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 375,
+        "media_key": "3_2110277418514632704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUk2IaQX0AADPn-.png",
+        "width": 680
+      },
+      {
+        "height": 375,
+        "media_key": "3_2110277422155173888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUk2In0WEAAnQqz.png",
+        "width": 680
+      },
+      {
+        "height": 375,
+        "media_key": "3_2110277430896128000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUk2JIYWcAAgFLi.png",
+        "width": 680
+      },
+      {
+        "height": 375,
+        "media_key": "3_2110277439104356352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUk2Jm9WEAANgoX.png",
+        "width": 680
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110277418514632704",
+            "3_2110277422155173888",
+            "3_2110277430896128000",
+            "3_2110277439104356352"
+          ],
+          "media_source_tweet_id": [
+            "2110407786110845046",
+            "2110407786110845046",
+            "2110407786110845046",
+            "2110407786110845046"
+          ]
+        },
+        "author_id": "2054583279257583616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1179475592837615616",
+              "name": "Martin Scorsese"
+            }
+          },
+          {
+            "domain": {
+              "description": "An entertainment personality in the world, like Anderson Cooper or Miranda Sings",
+              "id": "58",
+              "name": "Entertainment Personality"
+            },
+            "entity": {
+              "id": "1179475592837615616",
+              "name": "Martin Scorsese"
+            }
+          },
+          {
+            "domain": {
+              "description": "A film like Rogue One: A Star Wars Story",
+              "id": "86",
+              "name": "Movie"
+            },
+            "entity": {
+              "id": "1290268694782701574",
+              "name": "Taxi Driver"
+            }
+          },
+          {
+            "domain": {
+              "description": "A movie genre like Action",
+              "id": "87",
+              "name": "Movie Genre"
+            },
+            "entity": {
+              "id": "1284215709757628416",
+              "name": "Cult classics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A movie genre like Action",
+              "id": "87",
+              "name": "Movie Genre"
+            },
+            "entity": {
+              "id": "1287840544744329216",
+              "name": "Crime Films"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1166410125994708993",
+              "name": "Directors, producers & writers"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1179475592837615616",
+              "name": "Martin Scorsese"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1284215709757628416",
+              "name": "Cult classics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1287840544744329216",
+              "name": "Crime Films"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1290268694782701574",
+              "name": "Taxi Driver"
+            }
+          }
+        ],
+        "conversation_id": "2110745263614935164",
+        "created_at": "2026-10-15T14:51:01.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T15:51:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110745263614935164"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "98696877",
+              "start": 3,
+              "username": "Gibboanxious"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LaOZ2oJaD8",
+              "end": 83,
+              "expanded_url": "https://x.com/Gibboanxious/status/2110407786110845046/photo/1",
+              "media_key": "3_2110277418514632704",
+              "start": 60,
+              "url": "https://t.co/LaOZ2oJaD8"
+            },
+            {
+              "display_url": "pic.x.com/LaOZ2oJaD8",
+              "end": 83,
+              "expanded_url": "https://x.com/Gibboanxious/status/2110407786110845046/photo/1",
+              "media_key": "3_2110277422155173888",
+              "start": 60,
+              "url": "https://t.co/LaOZ2oJaD8"
+            },
+            {
+              "display_url": "pic.x.com/LaOZ2oJaD8",
+              "end": 83,
+              "expanded_url": "https://x.com/Gibboanxious/status/2110407786110845046/photo/1",
+              "media_key": "3_2110277430896128000",
+              "start": 60,
+              "url": "https://t.co/LaOZ2oJaD8"
+            },
+            {
+              "display_url": "pic.x.com/LaOZ2oJaD8",
+              "end": 83,
+              "expanded_url": "https://x.com/Gibboanxious/status/2110407786110845046/photo/1",
+              "media_key": "3_2110277439104356352",
+              "start": 60,
+              "url": "https://t.co/LaOZ2oJaD8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110745263614935164",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2110277418514632704"
+          },
+          {
+            "media_key": "3_2110277422155173888"
+          },
+          {
+            "media_key": "3_2110277430896128000"
+          },
+          {
+            "media_key": "3_2110277439104356352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110407786110845046",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Gibboanxious: Taxi Driver (1976) \n\ndir. Martin Scorsese https://t.co/LaOZ2oJaD8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110277418514632704",
+            "3_2110277422155173888",
+            "3_2110277430896128000",
+            "3_2110277439104356352"
+          ]
+        },
+        "author_id": "98696877",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1179475592837615616",
+              "name": "Martin Scorsese"
+            }
+          },
+          {
+            "domain": {
+              "description": "An entertainment personality in the world, like Anderson Cooper or Miranda Sings",
+              "id": "58",
+              "name": "Entertainment Personality"
+            },
+            "entity": {
+              "id": "1179475592837615616",
+              "name": "Martin Scorsese"
+            }
+          },
+          {
+            "domain": {
+              "description": "A film like Rogue One: A Star Wars Story",
+              "id": "86",
+              "name": "Movie"
+            },
+            "entity": {
+              "id": "1290268694782701574",
+              "name": "Taxi Driver"
+            }
+          },
+          {
+            "domain": {
+              "description": "A movie genre like Action",
+              "id": "87",
+              "name": "Movie Genre"
+            },
+            "entity": {
+              "id": "1284215709757628416",
+              "name": "Cult classics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A movie genre like Action",
+              "id": "87",
+              "name": "Movie Genre"
+            },
+            "entity": {
+              "id": "1287840544744329216",
+              "name": "Crime Films"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1166410125994708993",
+              "name": "Directors, producers & writers"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1179475592837615616",
+              "name": "Martin Scorsese"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1284215709757628416",
+              "name": "Cult classics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1287840544744329216",
+              "name": "Crime Films"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1290268694782701574",
+              "name": "Taxi Driver"
+            }
+          }
+        ],
+        "conversation_id": "2110407786110845046",
+        "created_at": "2026-10-14T16:30:00.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T17:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110407786110845046"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LaOZ2oJaD8",
+              "end": 65,
+              "expanded_url": "https://x.com/Gibboanxious/status/2110407786110845046/photo/1",
+              "media_key": "3_2110277418514632704",
+              "start": 42,
+              "url": "https://t.co/LaOZ2oJaD8"
+            },
+            {
+              "display_url": "pic.x.com/LaOZ2oJaD8",
+              "end": 65,
+              "expanded_url": "https://x.com/Gibboanxious/status/2110407786110845046/photo/1",
+              "media_key": "3_2110277422155173888",
+              "start": 42,
+              "url": "https://t.co/LaOZ2oJaD8"
+            },
+            {
+              "display_url": "pic.x.com/LaOZ2oJaD8",
+              "end": 65,
+              "expanded_url": "https://x.com/Gibboanxious/status/2110407786110845046/photo/1",
+              "media_key": "3_2110277430896128000",
+              "start": 42,
+              "url": "https://t.co/LaOZ2oJaD8"
+            },
+            {
+              "display_url": "pic.x.com/LaOZ2oJaD8",
+              "end": 65,
+              "expanded_url": "https://x.com/Gibboanxious/status/2110407786110845046/photo/1",
+              "media_key": "3_2110277439104356352",
+              "start": 42,
+              "url": "https://t.co/LaOZ2oJaD8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110407786110845046",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2110277418514632704"
+          },
+          {
+            "media_key": "3_2110277422155173888"
+          },
+          {
+            "media_key": "3_2110277430896128000"
+          },
+          {
+            "media_key": "3_2110277439104356352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 4224,
+          "like_count": 257,
+          "quote_count": 4,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "Taxi Driver (1976) \n\ndir. Martin Scorsese https://t.co/LaOZ2oJaD8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix_xie\n以前的号@thexiexx",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 12,
+                "username": "lkuaix_xie"
+              },
+              {
+                "end": 37,
+                "start": 28,
+                "username": "thexiexx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn6nm6"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2110745263614935164",
+        "name": "嚼嚼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136,
+          "following_count": 351,
+          "like_count": 3684,
+          "listed_count": 0,
+          "media_count": 348,
+          "tweet_count": 3067
+        },
+        "url": "https://t.co/QEp5sn6nm6",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-12-22T18:56:47.000Z",
+        "description": "Film & TV Reviews 🇮🇪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "boxd.it/3lwbF",
+                "end": 23,
+                "expanded_url": "https://boxd.it/3lwbF",
+                "start": 0,
+                "url": "https://t.co/fABF6YbQ1F"
+              }
+            ]
+          }
+        },
+        "id": "98696877",
+        "is_identity_verified": false,
+        "location": "Ireland",
+        "most_recent_tweet_id": "2110741995790774590",
+        "name": "Stephen Gibbons",
+        "pinned_tweet_id": "2108437301453824424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/98696877/1501717271",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2411806883/v3cgm5vv0846b3q65pza_normal.jpeg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70996,
+          "following_count": 61,
+          "like_count": 403855,
+          "listed_count": 244,
+          "media_count": 83605,
+          "tweet_count": 141089
+        },
+        "url": "https://t.co/fABF6YbQ1F",
+        "username": "Gibboanxious",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

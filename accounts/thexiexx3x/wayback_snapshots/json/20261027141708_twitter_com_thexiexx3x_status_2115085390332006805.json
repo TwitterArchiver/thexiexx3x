@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054583279257583616",
+    "conversation_id": "2115085390332006805",
+    "created_at": "2026-10-27T14:17:08.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T15:17:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115085390332006805"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2646266744",
+          "start": 3,
+          "username": "colinarmis"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115085390332006805",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 418
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114799468185104852",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @colinarmis: after almost an entire year of wanting to make it, but not having the skills or materials yet, I finally made my very dear…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1375,
+        "media_key": "3_2114799463017656321",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVlG6CxasAEj9Kc.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1379,
+        "media_key": "3_2114799463030280192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVlG6C0bUAAlxiy.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1606,
+        "media_key": "3_2114799463034400768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVlG6C1aMAAfKQj.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1372,
+        "media_key": "3_2114799463026053120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVlG6Cza0AAqOgB.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054583279257583616",
+        "conversation_id": "2115085390332006805",
+        "created_at": "2026-10-27T14:17:08.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T15:17:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115085390332006805"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2646266744",
+              "start": 3,
+              "username": "colinarmis"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115085390332006805",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 418
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114799468185104852",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @colinarmis: after almost an entire year of wanting to make it, but not having the skills or materials yet, I finally made my very dear…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114799463017656321",
+            "3_2114799463030280192",
+            "3_2114799463034400768",
+            "3_2114799463026053120"
+          ]
+        },
+        "author_id": "2646266744",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2114799468185104852",
+        "created_at": "2026-10-26T19:20:58.000Z",
+        "display_text_range": [
+          0,
+          178
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T20:20:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114799468185104852"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/exNHjgeDlQ",
+              "end": 202,
+              "expanded_url": "https://x.com/colinarmis/status/2114799468185104852/photo/1",
+              "media_key": "3_2114799463017656321",
+              "start": 179,
+              "url": "https://t.co/exNHjgeDlQ"
+            },
+            {
+              "display_url": "pic.x.com/exNHjgeDlQ",
+              "end": 202,
+              "expanded_url": "https://x.com/colinarmis/status/2114799468185104852/photo/1",
+              "media_key": "3_2114799463030280192",
+              "start": 179,
+              "url": "https://t.co/exNHjgeDlQ"
+            },
+            {
+              "display_url": "pic.x.com/exNHjgeDlQ",
+              "end": 202,
+              "expanded_url": "https://x.com/colinarmis/status/2114799468185104852/photo/1",
+              "media_key": "3_2114799463034400768",
+              "start": 179,
+              "url": "https://t.co/exNHjgeDlQ"
+            },
+            {
+              "display_url": "pic.x.com/exNHjgeDlQ",
+              "end": 202,
+              "expanded_url": "https://x.com/colinarmis/status/2114799468185104852/photo/1",
+              "media_key": "3_2114799463026053120",
+              "start": 179,
+              "url": "https://t.co/exNHjgeDlQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114799468185104852",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2114799463017656321"
+          },
+          {
+            "media_key": "3_2114799463030280192"
+          },
+          {
+            "media_key": "3_2114799463034400768"
+          },
+          {
+            "media_key": "3_2114799463026053120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 367,
+          "impression_count": 27165,
+          "like_count": 3851,
+          "quote_count": 6,
+          "reply_count": 13,
+          "retweet_count": 418
+        },
+        "reply_settings": "everyone",
+        "text": "after almost an entire year of wanting to make it, but not having the skills or materials yet, I finally made my very dear Teddy Doll, inspired by my love of the anatomical Venus https://t.co/exNHjgeDlQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 12,
+                "username": "lkuaix"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn5Pwy"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2115085390332006805",
+        "name": "嚼嚼",
+        "pinned_tweet_id": "2111848739111657566",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 133,
+          "following_count": 192,
+          "like_count": 3841,
+          "listed_count": 0,
+          "media_count": 361,
+          "tweet_count": 3149
+        },
+        "url": "https://t.co/QEp5sn5Pwy",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-07-14T20:05:31.000Z",
+        "description": "Bonehead, Angelic Kitty Miracle-chan, teddy bears.\nhttps://t.co/wsxap1OqCK",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tiny.cc/commission-form",
+                "end": 74,
+                "expanded_url": "http://tiny.cc/commission-form",
+                "start": 51,
+                "url": "https://t.co/wsxap1OqCK"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "colinarmistead.com",
+                "end": 23,
+                "expanded_url": "http://colinarmistead.com",
+                "start": 0,
+                "url": "https://t.co/6tNnFMSgvV"
+              }
+            ]
+          }
+        },
+        "id": "2646266744",
+        "is_identity_verified": false,
+        "location": "LA",
+        "most_recent_tweet_id": "2114909758658646165",
+        "name": "Colin",
+        "pinned_tweet_id": "2065678123090505811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2646266744/1771398442",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084352993617731584/ZIfTdq3a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 80983,
+          "following_count": 671,
+          "like_count": 56653,
+          "listed_count": 203,
+          "media_count": 6947,
+          "tweet_count": 21540
+        },
+        "url": "https://t.co/6tNnFMSgvV",
+        "username": "colinarmis",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

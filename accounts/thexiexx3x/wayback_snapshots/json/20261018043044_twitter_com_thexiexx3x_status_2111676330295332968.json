@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2111544952312209409"
+      ],
+      "media_source_tweet_id": [
+        "2111544990619095458"
+      ]
+    },
+    "author_id": "2054583279257583616",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2111676330295332968",
+    "created_at": "2026-10-18T04:30:44.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T05:30:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111676330295332968"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1446823147039305731",
+          "start": 3,
+          "username": "sunlove"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IBltcgoa8L",
+          "end": 36,
+          "expanded_url": "https://x.com/sunlove/status/2111544990619095458/video/1",
+          "media_key": "13_2111544952312209409",
+          "start": 13,
+          "url": "https://t.co/IBltcgoa8L"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111676330295332968",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2111544952312209409"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 210
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111544990619095458",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sunlove: https://t.co/IBltcgoa8L"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12800,
+        "height": 720,
+        "media_key": "13_2111544952312209409",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111544952312209409/img/4yNyLIuwh4XtzxCi.jpg",
+        "public_metrics": {
+          "view_count": 4042
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111544952312209409/vid/avc1/320x320/ltMq0ofpuZJujtzY.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111544952312209409/vid/avc1/540x540/QsWKEI29StsTe3R7.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111544952312209409/vid/avc1/720x720/OML843Wk0AFiWlqu.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111544952312209409/pl/l9vWi7gnmGN9V8yV.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111544952312209409"
+          ],
+          "media_source_tweet_id": [
+            "2111544990619095458"
+          ]
+        },
+        "author_id": "2054583279257583616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111676330295332968",
+        "created_at": "2026-10-18T04:30:44.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T05:30:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111676330295332968"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1446823147039305731",
+              "start": 3,
+              "username": "sunlove"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IBltcgoa8L",
+              "end": 36,
+              "expanded_url": "https://x.com/sunlove/status/2111544990619095458/video/1",
+              "media_key": "13_2111544952312209409",
+              "start": 13,
+              "url": "https://t.co/IBltcgoa8L"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111676330295332968",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2111544952312209409"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 210
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111544990619095458",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sunlove: https://t.co/IBltcgoa8L"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111544952312209409"
+          ]
+        },
+        "author_id": "1446823147039305731",
+        "conversation_id": "2111544990619095458",
+        "created_at": "2026-10-17T19:48:51.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T20:48:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111544990619095458"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IBltcgoa8L",
+              "end": 23,
+              "expanded_url": "https://x.com/sunlove/status/2111544990619095458/video/1",
+              "media_key": "13_2111544952312209409",
+              "start": 0,
+              "url": "https://t.co/IBltcgoa8L"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111544990619095458",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2111544952312209409"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 179,
+          "impression_count": 10036,
+          "like_count": 958,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 210
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/IBltcgoa8L"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix_xie\n以前的号@thexiexx",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 12,
+                "username": "lkuaix_xie"
+              },
+              {
+                "end": 37,
+                "start": 28,
+                "username": "thexiexx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn6nm6"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2111676330295332968",
+        "name": "嚼嚼",
+        "pinned_tweet_id": "2111116720425562550",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 134,
+          "following_count": 352,
+          "like_count": 3729,
+          "listed_count": 0,
+          "media_count": 356,
+          "tweet_count": 3103
+        },
+        "url": "https://t.co/QEp5sn6nm6",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2016927397065498624/0_xHZVi6_bigger.jpg",
+          "description": "Husher",
+          "url": "https://twitter.com/HusherExchange",
+          "user_id": [
+            "1959151398937141250"
+          ]
+        },
+        "created_at": "2021-10-09T13:01:37.000Z",
+        "description": "恋人 ⟡ renaissance Φ whitepill 𓆰 サイバーエンジェル ✶ magic ✮ athlete ♱ 金光 ✦ ♡⸝⸝ ✧ 21e8 ★彡",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sun21e8.xyz",
+                "end": 23,
+                "expanded_url": "http://sun21e8.xyz",
+                "start": 0,
+                "url": "https://t.co/GA1Y3xoFiE"
+              }
+            ]
+          }
+        },
+        "id": "1446823147039305731",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111602374544687307",
+        "name": "𝖍𝖊𝖑𝖎𝖔𝖕𝖍𝖎𝖑𝖎𝖆",
+        "pinned_tweet_id": "1930917494287458525",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1446823147039305731/1790001169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110440320504610816/kyNN1LGI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25063,
+          "following_count": 777,
+          "like_count": 207886,
+          "listed_count": 98,
+          "media_count": 20682,
+          "tweet_count": 66514
+        },
+        "url": "https://t.co/GA1Y3xoFiE",
+        "username": "sunlove",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

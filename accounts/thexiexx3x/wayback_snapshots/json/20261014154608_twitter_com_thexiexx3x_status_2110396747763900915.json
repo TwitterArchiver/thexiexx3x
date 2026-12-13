@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054583279257583616",
+    "conversation_id": "2110396747763900915",
+    "created_at": "2026-10-14T15:46:08.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T16:46:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110396747763900915"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "32970280",
+          "start": 3,
+          "username": "kikanicolela"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110396747763900915",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 35
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110032842294173973",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kikanicolela: GIF art helped shape the visual language of the internet. \n\nYet the artists who built that language are still too often o…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1000,
+        "media_key": "16_2109992038473117696",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HUgylGwXsAAVv2R.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HUgylGwXsAAVv2R.mp4"
+          }
+        ],
+        "width": 1000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054583279257583616",
+        "conversation_id": "2110396747763900915",
+        "created_at": "2026-10-14T15:46:08.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T16:46:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110396747763900915"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "32970280",
+              "start": 3,
+              "username": "kikanicolela"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110396747763900915",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 35
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110032842294173973",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kikanicolela: GIF art helped shape the visual language of the internet. \n\nYet the artists who built that language are still too often o…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2109992038473117696"
+          ]
+        },
+        "author_id": "32970280",
+        "conversation_id": "2110032842294173973",
+        "created_at": "2026-10-13T15:40:06.000Z",
+        "display_text_range": [
+          0,
+          202
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T16:40:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110032842294173973"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 172,
+              "id": "3367305946",
+              "start": 161,
+              "username": "haydiroket"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/A06YKGtjTa",
+              "end": 226,
+              "expanded_url": "https://x.com/kikanicolela/status/2110032842294173973/photo/1",
+              "media_key": "16_2109992038473117696",
+              "start": 203,
+              "url": "https://t.co/A06YKGtjTa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110032842294173973",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2109992038473117696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 4275,
+          "like_count": 155,
+          "quote_count": 3,
+          "reply_count": 28,
+          "retweet_count": 35
+        },
+        "reply_settings": "everyone",
+        "text": "GIF art helped shape the visual language of the internet. \n\nYet the artists who built that language are still too often overlooked in contemporary art history.\n\n@haydiroket is definitely one of them. \n🧵 https://t.co/A06YKGtjTa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix_xie\n以前的号@thexiexx",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 12,
+                "username": "lkuaix_xie"
+              },
+              {
+                "end": 37,
+                "start": 28,
+                "username": "thexiexx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn6nm6"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2110396747763900915",
+        "name": "嚼嚼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 347,
+          "like_count": 3657,
+          "listed_count": 0,
+          "media_count": 348,
+          "tweet_count": 3060
+        },
+        "url": "https://t.co/QEp5sn6nm6",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-04-18T18:39:32.000Z",
+        "description": "𝙰𝚁𝚃𝙸𝚂𝚃 • 𝙲𝙾𝙻𝙻𝙴𝙲𝚃𝙾𝚁 🇧🇷 🇧🇪 ▫️ artist since 2003 ▫️rep @GalerieCharlot ▫️curator @objktcom @kentocards ▫️PFP @tezzardz , banner @stipinpixel",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 52,
+                "username": "GalerieCharlot"
+              },
+              {
+                "end": 87,
+                "start": 78,
+                "username": "objktcom"
+              },
+              {
+                "end": 99,
+                "start": 88,
+                "username": "kentocards"
+              },
+              {
+                "end": 115,
+                "start": 106,
+                "username": "tezzardz"
+              },
+              {
+                "end": 137,
+                "start": 125,
+                "username": "stipinpixel"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/kikanicolela",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/kikanicolela",
+                "start": 0,
+                "url": "https://t.co/RngrsZoNGT"
+              }
+            ]
+          }
+        },
+        "id": "32970280",
+        "is_identity_verified": false,
+        "location": "Brussels & São Paulo",
+        "most_recent_tweet_id": "2110382615752540369",
+        "name": "Kika Nicolela",
+        "pinned_tweet_id": "2103106139437285467",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/32970280/1791189578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107027916957642752/CsfQkmkj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22112,
+          "following_count": 10372,
+          "like_count": 196395,
+          "listed_count": 204,
+          "media_count": 6508,
+          "tweet_count": 82499
+        },
+        "url": "https://t.co/RngrsZoNGT",
+        "username": "kikanicolela",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

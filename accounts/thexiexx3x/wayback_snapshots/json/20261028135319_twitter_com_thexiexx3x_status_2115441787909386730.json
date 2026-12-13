@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054583279257583616",
+    "conversation_id": "2115310209300300230",
+    "created_at": "2026-10-28T13:53:19.000Z",
+    "display_text_range": [
+      14,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T14:53:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115441787909386730"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "4017600255",
+          "start": 0,
+          "username": "Anarchyunity"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115441787909386730",
+    "in_reply_to_user_id": "4017600255",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115310209300300230",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Anarchyunity 卧槽恶心吐了呀恶臭味溢出屏幕"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 208,
+        "media_key": "3_2115310192187654144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVsXaZMbwAAI9Gx.jpg",
+        "width": 576
+      },
+      {
+        "height": 1390,
+        "media_key": "3_2115310200592977920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVsXa4ga0AAJFIg.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054583279257583616",
+        "conversation_id": "2115310209300300230",
+        "created_at": "2026-10-28T13:53:19.000Z",
+        "display_text_range": [
+          14,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T14:53:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115441787909386730"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "4017600255",
+              "start": 0,
+              "username": "Anarchyunity"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115441787909386730",
+        "in_reply_to_user_id": "4017600255",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115310209300300230",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Anarchyunity 卧槽恶心吐了呀恶臭味溢出屏幕"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115310192187654144",
+            "3_2115310200592977920"
+          ]
+        },
+        "author_id": "4017600255",
+        "conversation_id": "2115310209300300230",
+        "created_at": "2026-10-28T05:10:29.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T06:10:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115310209300300230"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4BkVXqE6dr",
+              "end": 103,
+              "expanded_url": "https://x.com/Anarchyunity/status/2115310209300300230/photo/1",
+              "media_key": "3_2115310192187654144",
+              "start": 80,
+              "url": "https://t.co/4BkVXqE6dr"
+            },
+            {
+              "display_url": "pic.x.com/4BkVXqE6dr",
+              "end": 103,
+              "expanded_url": "https://x.com/Anarchyunity/status/2115310209300300230/photo/1",
+              "media_key": "3_2115310200592977920",
+              "start": 80,
+              "url": "https://t.co/4BkVXqE6dr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115310209300300230",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115310192187654144"
+          },
+          {
+            "media_key": "3_2115310200592977920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 564,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "像这种贱公畜就别问我问题，我一直引导他还看不出来。这种坏的心安理得的人让我后背发凉，还不是普通的坏，你他妈不自己就想在推特天天想操逼？真以为有人给你这种公畜呢 https://t.co/4BkVXqE6dr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-13T15:25:47.000Z",
+        "description": "人类的嚎叫\n画画的东西在@lkuaix",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 12,
+                "username": "lkuaix"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liangkuaixiex_…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liangkuaixiex_x/pub",
+                "start": 0,
+                "url": "https://t.co/QEp5sn5Pwy"
+              }
+            ]
+          }
+        },
+        "id": "2054583279257583616",
+        "is_identity_verified": false,
+        "location": "应许记忆之城",
+        "most_recent_tweet_id": "2115441787909386730",
+        "name": "嚼嚼",
+        "pinned_tweet_id": "2111848739111657566",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054583279257583616/1789143945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105903302756139008/ZZtPcn-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 133,
+          "following_count": 193,
+          "like_count": 3863,
+          "listed_count": 0,
+          "media_count": 362,
+          "tweet_count": 3156
+        },
+        "url": "https://t.co/QEp5sn5Pwy",
+        "username": "thexiexx3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-10-22T15:09:05.000Z",
+        "description": "想称呼我就叫我安那其，双性恋🌈，一位普通的罪木厨，超高校级的oder💊，孤独症谱系人，11年，传奇药师攒学费中☠️助理@purity1415742大号@99905230523aol/正在期盼大麻与致幻剂合法化\ndis群组：https://t.co/qo02O9G4mC",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 59,
+                "username": "purity1415742"
+              },
+              {
+                "end": 90,
+                "start": 75,
+                "username": "99905230523aol"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "discord.gg/V9hxkR3B",
+                "end": 134,
+                "expanded_url": "https://discord.gg/V9hxkR3B",
+                "start": 111,
+                "url": "https://t.co/qo02O9G4mC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+yni2P3MRcnw3Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+yni2P3MRcnw3YWM0",
+                "start": 0,
+                "url": "https://t.co/pSEtU4UuXq"
+              }
+            ]
+          }
+        },
+        "id": "4017600255",
+        "is_identity_verified": false,
+        "location": "只是一个单纯喜欢药物的人",
+        "most_recent_tweet_id": "2115313206784827748",
+        "name": "无政府主义联盟²（无职转生版）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4017600255/1792316903",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114978117097836545/wl8aHdJj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 278,
+          "following_count": 141,
+          "like_count": 62,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 79
+        },
+        "url": "https://t.co/pSEtU4UuXq",
+        "username": "Anarchyunity",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
